@@ -1,0 +1,4 @@
+streamlit>=1.50,<2
+openai>=1.50,<3
+pydantic>=2.7,<3
+pypdf>=5.0,<7
