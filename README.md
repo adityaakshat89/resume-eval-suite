@@ -3,6 +3,10 @@
 A Streamlit tool that normalizes resumes into a typed schema, verifies the output
 against the source text, and ships with a repeatable evaluation harness.
 
+**Live demo:** https://resume-eval-suite.streamlit.app/
+
+Click "View injection defense example" for an instant result, no API key needed.
+
 ## Architecture
 
 ```
